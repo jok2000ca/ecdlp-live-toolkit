@@ -60,6 +60,7 @@ ecdlp-live-toolkit/
 │   ├── eccp109/             # 109-bit CUDA walker, dpserver, and 1 GiB Blocked Bloom Filter
 │   ├── mnt4_126/            # Clean-room MIT Phase-B STNFS descent solver (8D LLL + GMP Bernstein + 4D sieve)
 │   ├── mnt6_124/            # Clean-room MIT Phase-B SexTNFS descent solver (CUDA 6D special-Q + GMP)
+│   │   └── mmap_descent/    # mmap hash-table descent solver + convert_table for Raullen Chai's Apache-2.0 mnt6-124-vlogs-v1 release
 │   ├── mnt6_159/            # Algebraic core & 6D norm sampler for mnt6-159 (K_{3,7} + pure Phi_8 Z^4 + 1)
 │   ├── ss_128/              # Supersingular k=2 (128-bit) Tate-pairing + T_2(F_p) 2D Lagrange-Gauss lift solver
 │   ├── ss384/               # Exact LLL Joux-Lercier / TowerJL polynomial selector for ss-384 (CADO-NFS poly export)
